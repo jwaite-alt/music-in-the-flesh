@@ -3,7 +3,7 @@ title: On Trust
 date: 2026-12-06
 author: Bettina Varwig
 description: A reflection on our 'Heart of Bach' workshop and the particular forms of trust between fellow humans that collective music-making can inspire.
-cover: /images/uploads/amo.png
+cover: /images/uploads/amo.jpg
 coverAlt: ''
 coverLayout: wide
 draft: false
